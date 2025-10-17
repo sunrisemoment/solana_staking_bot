@@ -1,0 +1,14 @@
+{
+    "rpc_url": "https://api.devnet.solana.com",
+    "min_stake_amount": 0.1,
+    "check_interval": 600,
+    "max_validator_commission": 10,
+    "min_validator_score": 70,
+    "dry_run": true,
+    "network": "devnet",
+    "stake_reserve_amount": 0.05,
+    "max_validators_to_stake": 2,
+    "health_check_interval": 120,
+    "alert_telegram_enabled": false,
+    "alert_discord_enabled": false
+}

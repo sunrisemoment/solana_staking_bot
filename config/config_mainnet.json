@@ -1,0 +1,18 @@
+{
+    "rpc_url": "https://api.mainnet-beta.solana.com",
+    "websocket_url": "wss://api.mainnet-beta.solana.com",
+    "min_stake_amount": 1.0,
+    "check_interval": 1800,
+    "max_validator_commission": 8,
+    "min_validator_score": 80,
+    "dry_run": false,
+    "stake_reserve_amount": 0.1,
+    "max_validators_to_stake": 3,
+    "commission_threshold": 10,
+    "min_apy_estimate": 6.0,
+    "health_check_interval": 300,
+    "auto_compound_threshold": 0.5,
+    "performance_metrics": true,
+    "alert_telegram_enabled": false,
+    "alert_discord_enabled": false
+}
